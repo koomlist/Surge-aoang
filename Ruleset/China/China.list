@@ -1,5 +1,5 @@
 # China CIDR, https://misaka.io
-# Update: Mon Dec 21 2026 02:32:55 GMT+0000 (Coordinated Universal Time)
+# Update: Mon Dec 21 2026 09:31:59 GMT+0000 (Coordinated Universal Time)
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -361,6 +361,7 @@ IP-CIDR,45.12.88.0/24
 IP-CIDR,45.12.90.0/24
 IP-CIDR,45.40.192.0/18
 IP-CIDR,45.61.200.0/23
+IP-CIDR,45.61.226.0/24
 IP-CIDR,45.65.20.0/22
 IP-CIDR,45.67.223.0/24
 IP-CIDR,45.81.34.0/24
